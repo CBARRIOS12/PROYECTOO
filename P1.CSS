@@ -1,0 +1,54 @@
+body {
+  background-color: #7C899C; 
+}
+
+ .slider img {
+            width: 100%;
+            height: auto;
+            max-height: 450px; /* Ajusta la altura máxima a tu gusto */
+            object-fit: cover;
+        }
+.slider-container {
+     width: 80%; /* Controla el ancho del slider en tu pantalla */
+     margin: 0 auto 30px auto;
+ }
+
+/* Ajustamos la sección para que el texto fluya hacia abajo y no hacia los lados */
+.seccion {
+    display: inline-grid;
+    flex-direction: column; /* Organiza el contenido en vertical */
+    padding: 25px;          /* Espacio interno para que el texto no toque los bordes */
+    text-align: center;     /* Centra el texto */
+    box-sizing: border-box; /* Importante para que el padding no agrande la caja */
+}
+a {
+    color: inherit;       /* Quita el color azul y hereda el del padre */
+    text-decoration: none; /* Tip extra: Esto quita la línea subrayada */
+}
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Dos columnas iguales */
+    grid-template-rows: 300px 300px; /* Ajusta la altura a tu gusto */
+    gap: 15px; 
+    padding: 30px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.seccion {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white; /* Texto blanco para que resalte */
+    font-family: Arial, sans-serif;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Un poco de sombra para que se vea pro */
+}
+
+/* Colores individuales */
+.s1 { background-color: #A89696; } /* Azul */
+.s2 { background-color: #A89696; } /* Verde */
+.s3 { background-color: #A89696; } /* Amarillo */
+.s4 { background-color: #A89696; } /* Morado */

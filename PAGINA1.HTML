@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PROYECTO HTML</title>
+    <link rel="stylesheet" type="text/css" href="CSS/p1.css">
+    <!--ICONOS-->
+<script src="https://kit.fontawesome.com/2600c6ce36.js"
+crossorigin="anonymous"> </script>
+      <!--slider-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.css">
+   
+</head>
+<body>
+    <h1 style="text-align: center;">PROYECTO DE INTRODUCCIÓN A LOS SISTEMAS</h1>
+  <CENTER>
+<button>  <a href="inicio.html">Iniciar Sesión</a></button>
+</CENTER>
+
+    <hr>
+
+    <div class="slider-container">
+        <div class="slider">
+            <div><img src="IMG/IMAGEN1.JFIF" alt="IMAGEN1"></div>
+            <div><img src="IMG/IMAGEN2.JPEG" alt="IMAGEN2"></div>
+            <div><img src="IMG/IMAGEN3.JFIF" alt="IMAGEN3"></div>
+        </div>
+    </div>
+
+    <div class="grid-container">
+        <div class="seccion s1">
+            <div class="contenido">
+                <h1>VISIÓN</h1>
+                <p>Trabajar con grandes empresas o crear un negocio para desarrollar sistemas para empresas nuevas</p>
+            </div>
+        </div>
+
+        <div class="seccion s2">
+            <div class="contenido">
+                <h1>MISIÓN</h1>
+                <p>Convertirme en un profesional capaz de transformar ideas en realidades y en sistemas eficientes y útiles para la sociedad</p>
+            </div>
+        </div>
+
+        <div class="seccion s3">
+            <div class="contenido">
+                <h1>PRINCIPIOS</h1>
+                <ul>
+                    <li>RESPONSABILIDAD</li>
+                    <li>DISCIPLINA</li>
+                    <li>ÉTICA PROFESIONAL</li>
+                    <li>TRABAJO EN EQUIPO</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="seccion s4">
+            <div class="contenido">         
+                <h1>VALORES</h1>
+                <ul>
+                    <li>INNOVACIÓN</li>
+                    <li>APRENDIZAJE CONTINUO</li>
+                    <li>OBJETIVIDAD</li>
+                    <li>INTEGRIDAD</li>
+                    <li>RESPONSABILIDAD SOCIAL</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.min.js"></script>
+
+    <script>
+        $(document).ready(function(){
+            $('.slider').bxSlider({
+                mode: 'horizontal',
+                pause: 3000,
+                controls: true,
+                pager: true
+            });
+        });
+    </script>
+
+    <hr>
+    <footer>
+        <center>
+            <i class="fa fa-facebook"></i>
+    <i class="fa fa-instagram"></i>
+    <i class="fa fa-"></i>
+    <i class="fa fa-whatsapp"></i>
+    <i class="fa fa-twitter"></i>
+  <h2>&copy; 2026 Proyecto de Introducción a los Sistemas - Carlos Barrios</h2>
+  <p>Contacto: <a href="cbarriosr12@miumg.edu.gt">cbarriosr12@miumg.edu.gt</a></p>
+</footer>
+</center>
+
+</body>
+</html>
